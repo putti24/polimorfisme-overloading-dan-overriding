@@ -1,4 +1,4 @@
-package polimorfisme;
+package E31253091_TRIHAYU_PUTRININGRAT;
 // Class parent (overloading)
 class SistemPembayaran {
 
